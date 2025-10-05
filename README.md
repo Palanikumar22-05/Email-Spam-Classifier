@@ -12,7 +12,7 @@ A machine learning project that classifies emails/messages as **Spam** or **Ham*
 - Visualization: confusion matrix, top spam keywords  
 - Real-time prediction function to classify new email text  
 
----
+
 
 ## 🧰 Setup & Installation
 
